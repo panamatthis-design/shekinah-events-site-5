@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shekinahroyaleevents.github.io/sitemap.xml
