@@ -450,18 +450,86 @@ footer {
   .container {
     flex-direction: column;
     align-items: flex-start;
+    padding: 20px 18px;
   }
   nav {
-    gap: 12px;
+    gap: 10px;
+    width: 100%;
+  }
+  nav a,
+  .cta {
+    width: 100%;
+    text-align: center;
+  }
+  .main-hero {
+    padding: 48px 18px 30px;
   }
   .hero-right {
-    min-height: 420px;
+    min-height: 320px;
+  }
+  .hero-image {
+    max-width: 100%;
+    max-height: 320px;
+  }
+  .home-title {
+    font-size: 2.4rem;
+    line-height: 1.05;
+  }
+  .hero-subtitle {
+    font-size: 0.75rem;
+    letter-spacing: 0.24em;
+  }
+  .hero-text {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+  .hero-actions {
+    flex-direction: column;
+  }
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    text-align: center;
   }
   .features {
     grid-template-columns: 1fr;
+    gap: 16px;
   }
-  .hero-text {
-    font-size: 1rem;
+  .feature-card {
+    padding: 20px;
+    min-height: auto;
+  }
+  .reservation-card {
+    padding: 0 18px 40px;
+  }
+  .reservation-content {
+    padding: 24px;
+  }
+  .reservation-content h2 {
+    font-size: 1.5rem;
+  }
+  .reservation-tag {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+  }
+  .reservation-form {
+    grid-template-columns: 1fr;
+  }
+  .reservation-form button {
+    width: 100%;
+  }
+  .home-contact {
+    padding: 0 18px 28px;
+  }
+  .home-contact-content {
+    grid-template-columns: 1fr;
+  }
+  .contact-card {
+    padding: 20px;
+  }
+  footer {
+    padding: 20px 18px 32px;
+    font-size: 0.9rem;
   }
 }
 </style>
