@@ -1,0 +1,263 @@
+/* Décor Noël Shekinah Royale Events */
+:root {
+  --xmas-red: #b91f32;
+  --xmas-green: #1f7a50;
+  --xmas-snow: #fffaf2;
+  --xmas-gold: #e1c46a;
+}
+
+body.christmas-theme {
+  position: relative;
+}
+
+body.christmas-theme::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  pointer-events: none;
+  opacity: .42;
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.9) 0 1.5px, transparent 1.8px),
+    radial-gradient(circle, rgba(255,255,255,.75) 0 1px, transparent 1.4px);
+  background-size: 96px 96px, 137px 137px;
+  background-position: 20px 10px, 70px 48px;
+  animation: xmas-snowfall 18s linear infinite;
+}
+
+body.christmas-theme::after {
+  content: "";
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 998;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff 0 3px, #d4af37 4px 10px, #7e1030 11px 13px, transparent 14px);
+  box-shadow: 0 0 18px rgba(212,175,55,.32);
+  pointer-events: none;
+}
+
+.christmas-banner {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 7px 12px;
+  color: #fffaf2;
+  background:
+    radial-gradient(circle at 12% 30%, rgba(255,255,255,.12), transparent 18%),
+    radial-gradient(circle at 88% 70%, rgba(225,196,106,.13), transparent 20%),
+    linear-gradient(90deg, #65101f, #a7192e 25%, #176844 75%, #104b34);
+  border-bottom: 1px solid rgba(225,196,106,.7);
+  box-shadow: inset 0 -3px 10px rgba(0,0,0,.12);
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.christmas-banner::before,
+.christmas-banner::after {
+  position: absolute;
+  top: 50%;
+  color: rgba(255,250,242,.85);
+  font-size: 15px;
+  line-height: 1;
+  transform: translateY(-50%);
+  text-shadow: 0 0 10px rgba(255,255,255,.35);
+  pointer-events: none;
+}
+
+.christmas-banner::before {
+  content: "❄";
+  left: max(16px, calc((100% - 1120px) / 2));
+}
+
+.christmas-banner::after {
+  content: "❄";
+  right: max(16px, calc((100% - 1120px) / 2));
+}
+
+.christmas-banner span {
+  color: #eadc9a;
+  font-size: 14px;
+  text-shadow: 0 0 10px rgba(225,196,106,.6);
+}
+
+body.christmas-theme header {
+  box-shadow: 0 8px 28px rgba(5,11,28,.28);
+}
+
+body.christmas-theme header::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -10px;
+  height: 12px;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 3% 70%, #f6e5a5 0 3px, rgba(225,196,106,.35) 4px, transparent 8px),
+    radial-gradient(circle at 19% 70%, #d92d42 0 3px, rgba(217,45,66,.3) 4px, transparent 8px),
+    radial-gradient(circle at 35% 70%, #f6e5a5 0 3px, rgba(225,196,106,.35) 4px, transparent 8px),
+    radial-gradient(circle at 51% 70%, #38a56e 0 3px, rgba(56,165,110,.3) 4px, transparent 8px),
+    radial-gradient(circle at 67% 70%, #f6e5a5 0 3px, rgba(225,196,106,.35) 4px, transparent 8px),
+    radial-gradient(circle at 83% 70%, #d92d42 0 3px, rgba(217,45,66,.3) 4px, transparent 8px),
+    radial-gradient(circle at 98% 70%, #38a56e 0 3px, rgba(56,165,110,.3) 4px, transparent 8px),
+    linear-gradient(180deg, transparent 0 25%, rgba(31,122,80,.72) 27% 34%, transparent 37%);
+  opacity: .9;
+}
+
+body.christmas-theme .logo-circle {
+  position: relative;
+  box-shadow: 0 0 0 4px rgba(185,31,50,.14), 0 0 22px rgba(225,196,106,.16);
+}
+
+body.christmas-theme .logo-circle::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: -14px;
+  width: 31px;
+  height: 19px;
+  border-radius: 24px 24px 5px 5px;
+  background: linear-gradient(145deg, #ef4051 0%, #c51e35 62%, #8e1428 100%);
+  transform: rotate(-18deg);
+  border: 2px solid #fffaf2;
+  box-shadow: 0 3px 7px rgba(0,0,0,.22), inset 0 -3px 4px rgba(95,5,21,.2);
+  z-index: 3;
+}
+
+body.christmas-theme .logo-circle::after {
+  content: "";
+  position: absolute;
+  left: 38px;
+  top: -15px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fffaf2;
+  border: 1px solid rgba(225,196,106,.7);
+  box-shadow: 0 3px 6px rgba(0,0,0,.2);
+  z-index: 4;
+}
+
+body.christmas-theme nav a.active,
+body.christmas-theme nav a:hover {
+  border-color: rgba(225,196,106,.72);
+  box-shadow: inset 0 0 18px rgba(185,31,50,.11), 0 8px 22px rgba(0,0,0,.16);
+}
+
+body.christmas-theme .feature-card,
+body.christmas-theme .service-card,
+body.christmas-theme .gallery-card,
+body.christmas-theme .contact-card,
+body.christmas-theme .contact-info-card,
+body.christmas-theme .map-card,
+body.christmas-theme .reservation-content,
+body.christmas-theme .process-step {
+  border-color: rgba(225,196,106,.34);
+}
+
+body.christmas-theme .btn-primary,
+body.christmas-theme .cta,
+body.christmas-theme .btn-gallery,
+body.christmas-theme .cta-btn,
+body.christmas-theme .contact-form button,
+body.christmas-theme .reservation-form button {
+  box-shadow: 0 14px 30px rgba(185,31,50,.24), 0 0 0 1px rgba(225,196,106,.18);
+}
+
+body.christmas-theme .hero-right {
+  isolation: isolate;
+}
+
+body.christmas-theme .hero-right::after {
+  content: "WINTER CELEBRATION";
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
+  padding: 9px 13px;
+  color: #fffaf2;
+  background: rgba(13,66,46,.86);
+  border: 1px solid rgba(225,196,106,.72);
+  border-radius: 999px;
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: .16em;
+  box-shadow: 0 8px 22px rgba(0,0,0,.25);
+}
+
+body.christmas-theme .gallery-top h1::after,
+body.christmas-theme .hero-top h1::after {
+  content: " ✦";
+  color: #f0df9e;
+  font-size: .32em;
+  vertical-align: top;
+  text-shadow: 0 0 14px rgba(225,196,106,.55);
+}
+
+@keyframes xmas-snowfall {
+  from { background-position: 20px -96px, 70px -137px; }
+  to { background-position: 20px 96px, 70px 137px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.christmas-theme::before { animation: none; }
+}
+
+@media (max-width: 720px) {
+  body.christmas-theme .logo-circle::before {
+    left: 13px;
+    top: -11px;
+    width: 25px;
+    height: 16px;
+  }
+
+  body.christmas-theme .logo-circle::after {
+    left: 32px;
+    top: -12px;
+    width: 8px;
+    height: 8px;
+  }
+
+  .christmas-banner {
+    min-height: 32px;
+    font-size: 9px;
+    letter-spacing: .12em;
+  }
+
+  .christmas-banner::before,
+  .christmas-banner::after {
+    font-size: 12px;
+  }
+
+  .christmas-banner::before { left: 8px; }
+  .christmas-banner::after { right: 8px; }
+
+  body.christmas-theme .hero-right::after {
+    right: 12px;
+    bottom: 12px;
+    padding: 7px 10px;
+    font-size: 8px;
+  }
+
+  body.christmas-theme::before {
+    opacity: .22;
+  }
+
+  body.christmas-theme::after {
+    right: 10px;
+    bottom: 10px;
+    width: 22px;
+    height: 22px;
+  }
+}
